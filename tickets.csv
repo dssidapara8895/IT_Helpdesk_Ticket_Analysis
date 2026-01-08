@@ -1,0 +1,11 @@
+ticket_id,issue_type,description,priority,status
+101,Password Reset,User unable to log in,High,Open
+102,WiFi Issue,Frequent disconnections,Medium,Open
+103,Printer Issue,Printer not responding,Low,Open
+104,MFA Problem,Authentication failed,High,Open
+105,Software Install,Application not installing,Medium,Open
+106,Account Locked,Too many failed login attempts,High,Open
+107,Email Issue,Outlook not syncing,Medium,Open
+108,VPN Issue,Unable to connect to VPN,High,Open
+109,Slow System,Computer running very slow,Low,Open
+110,Disk Space Low,Low disk space warning,Medium,Open

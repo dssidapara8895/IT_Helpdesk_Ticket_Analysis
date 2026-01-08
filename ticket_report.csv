@@ -1,0 +1,11 @@
+ticket_id,issue_type,priority,suggested_resolution,security_related,risk_level,security_notes
+101,Password Reset,High,Verify user identity and reset password,Yes,High,Verify identity; check for unusual reset requests
+102,WiFi Issue,Medium,Check network connection and restart adapter,No,Low,
+103,Printer Issue,Low,Restart printer and reinstall drivers,No,Low,
+104,MFA Problem,High,Re-register MFA device,Yes,High,Confirm user; review repeated failures; re-register MFA
+105,Software Install,Medium,Verify permissions and system requirements,No,Low,
+106,Account Locked,High,Unlock account and confirm correct credentials,Yes,High,Check failed login attempts; confirm user; consider escalation if suspicious
+107,Email Issue,Medium,Check Outlook sync settings and network connection,No,Low,
+108,VPN Issue,High,Verify VPN credentials and check internet connectivity,Yes,High,Confirm user access; check location/network; escalate if repeated failures
+109,Slow System,Low,"Check startup apps, disk usage, and run basic scans",No,Low,
+110,Disk Space Low,Medium,Remove temporary files and check large folders,No,Low,
